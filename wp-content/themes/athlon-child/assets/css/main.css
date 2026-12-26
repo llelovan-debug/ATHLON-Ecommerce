@@ -1,0 +1,18 @@
+
+/* ATHLON - Identidade visual */
+
+:root {
+    --athlon-primary: #C5F536;
+    --athlon-black: #111111;
+    --athlon-white: #FFFFFF;
+    --athlon-gray: #F2F2F2;
+
+    --athlon-font-heading: 'Barlow Condensed', sans-serif;
+    --athlon-font-body: 'Inter', sans-serif;
+
+    --athlon-radius-sm: 4px;
+    --athlon-radius-md: 8px;
+    --athlon-radius-lg: 16px;
+
+    --athlon-transition: 0.3s ease;
+}
