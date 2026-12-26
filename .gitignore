@@ -1,0 +1,46 @@
+# Ignorar tudo por omissao
+/*
+
+# Configuracoes do projecto
+!/.gitignore
+!/.editorconfig
+!/README.md
+
+# Documentacao e testes
+!/docs/
+!/tests/
+
+# Desenvolvimento proprio
+!/wp-content/
+/wp-content/*
+
+# Plugin Athlon Core
+!/wp-content/plugins/
+/wp-content/plugins/*
+!/wp-content/plugins/athlon-core/
+
+# Tema personalizado
+!/wp-content/themes/
+/wp-content/themes/*
+!/wp-content/themes/athlon-child/
+
+# Credenciais e ficheiros sensiveis
+wp-config.php
+.env
+.env.*
+!.env.example
+*.sql
+*.sql.gz
+*.log
+*.pem
+*.key
+
+# Dependencias
+node_modules/
+vendor/
+
+# Ficheiros do sistema e IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
